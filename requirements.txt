@@ -1,0 +1,5 @@
+pandas
+
+# simulation_model 資料夾（延伸研究）另外需要：
+numpy
+matplotlib
